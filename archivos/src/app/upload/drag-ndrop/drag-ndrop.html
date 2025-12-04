@@ -1,0 +1,15 @@
+<div class="dropzone"
+    (dragover)="onDragOver($event)"
+    (dragleave)="onDragLeave($event)"
+    (drop)="onDrop($event)"
+    [ngClass]="{
+        'dragging': isDragOver
+    }"
+>
+    <span>Drag an image here</span>
+</div>
+@if (file) {
+    <p>Seleccionaste: {{file.name}}</p>
+}
+
+<button (click)="upload()" [disabled]="!file">Upload</button>

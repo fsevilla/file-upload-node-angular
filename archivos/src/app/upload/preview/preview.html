@@ -1,0 +1,9 @@
+<input #input type="file" (change)="onFileSelected(input)" accept="image/*" />
+
+<div (click)="triggerUpload(input)" class="upload"
+  [ngStyle]="{
+    backgroundImage: `url('${previewUrl}')`
+  }"
+></div>
+<button (click)="clearFile(input)" [disabled]="!file">Clear</button>
+<button (click)="upload()" [disabled]="!file">Upload</button>

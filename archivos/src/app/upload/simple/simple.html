@@ -1,0 +1,4 @@
+<p>Selecciona un archivo:</p>
+<input #input type="file" (change)="onFileSelected(input)" accept="image/*" />
+<button (click)="clearFile(input)" [disabled]="!file">Clear</button>
+<button (click)="upload()" [disabled]="!file">Upload</button>
